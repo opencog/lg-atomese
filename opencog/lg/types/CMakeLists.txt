@@ -26,7 +26,7 @@ ADD_DEPENDENCIES(lg-types lg_atom_types)
 
 INSTALL (TARGETS lg-types
 	EXPORT LGAtomeseTargets
-	LIBRARY DESTINATION "lib${LIB_DIR_SUFFIX}/opencog"
+	LIBRARY DESTINATION "${CMAKE_INSTALL_LIBDIR}/opencog"
 )
 
 # Create a symlink so the library can also be found as libnlp-types.so
@@ -35,7 +35,7 @@ INSTALL (TARGETS lg-types
 IF (LG_VERSION_MAJOR EQUAL 5 AND LG_VERSION_MINOR LESS 13)
 	INSTALL(CODE "execute_process(COMMAND ${CMAKE_COMMAND} -E create_symlink \
 		liblg-types.so \
-		\$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/lib${LIB_DIR_SUFFIX}/opencog/libnlp-types.so)")
+		\$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_LIBDIR}/opencog/libnlp-types.so)")
 ENDIF ()
 
 INSTALL (FILES
