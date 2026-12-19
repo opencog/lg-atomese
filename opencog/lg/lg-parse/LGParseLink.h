@@ -55,7 +55,7 @@ protected:
 	ValuePtr make_words(Linkage, const char*, AtomSpace*) const;
 
 public:
-	LGParseLink(const HandleSeq&&, Type=LG_PARSE_LINK);
+	LGParseLink(HandleSeq&&, Type=LG_PARSE_LINK);
 	LGParseLink(const LGParseLink&) = delete;
 	LGParseLink& operator=(const LGParseLink&) = delete;
 
@@ -68,7 +68,7 @@ public:
 class LGParseDisjuncts : public LGParseLink
 {
 public:
-	LGParseDisjuncts(const HandleSeq&&, Type=LG_PARSE_DISJUNCTS);
+	LGParseDisjuncts(HandleSeq&&, Type=LG_PARSE_DISJUNCTS);
 	LGParseDisjuncts(const LGParseDisjuncts&) = delete;
 	LGParseDisjuncts& operator=(const LGParseDisjuncts&) = delete;
 };
@@ -76,7 +76,7 @@ public:
 class LGParseSections : public LGParseLink
 {
 public:
-	LGParseSections(const HandleSeq&&, Type=LG_PARSE_SECTIONS);
+	LGParseSections(HandleSeq&&, Type=LG_PARSE_SECTIONS);
 	LGParseSections(const LGParseSections&) = delete;
 	LGParseSections& operator=(const LGParseSections&) = delete;
 };
@@ -84,7 +84,7 @@ public:
 class LGParseBonds : public LGParseLink
 {
 public:
-	LGParseBonds(const HandleSeq&&, Type=LG_PARSE_BONDS);
+	LGParseBonds(HandleSeq&&, Type=LG_PARSE_BONDS);
 	LGParseBonds(const LGParseBonds&) = delete;
 	LGParseBonds& operator=(const LGParseBonds&) = delete;
 };

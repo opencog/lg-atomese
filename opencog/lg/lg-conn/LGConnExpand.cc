@@ -44,7 +44,7 @@ using namespace opencog;
 ///         LgSubType "*"
 ///         LgSubType "c"
 ///
-LGConnExpand::LGConnExpand(const HandleSeq&& oset, Type t)
+LGConnExpand::LGConnExpand(HandleSeq&& oset, Type t)
 	: FunctionLink(std::move(oset), t)
 {
 	if (not nameserver().isA(t, LG_CONN_EXPAND))

@@ -63,7 +63,7 @@ protected:
 	void init();
 
 public:
-	LGConnExpand(const HandleSeq&&, Type = LG_CONN_EXPAND);
+	LGConnExpand(HandleSeq&&, Type = LG_CONN_EXPAND);
 	LGConnExpand(const LGConnExpand&) = delete;
 	LGConnExpand& operator=(const LGConnExpand&) = delete;
 

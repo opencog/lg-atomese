@@ -65,7 +65,7 @@ void LGDictEntry::init()
 			oset[1]->to_string().c_str());
 }
 
-LGDictEntry::LGDictEntry(const HandleSeq&& oset, Type t)
+LGDictEntry::LGDictEntry(HandleSeq&& oset, Type t)
 	: FunctionLink(std::move(oset), t)
 {
 	// Type must be as expected
@@ -139,7 +139,7 @@ void LGHaveDictEntry::init()
 			oset[1]->to_string().c_str());
 }
 
-LGHaveDictEntry::LGHaveDictEntry(const HandleSeq&& oset, Type t)
+LGHaveDictEntry::LGHaveDictEntry(HandleSeq&& oset, Type t)
 	: EvaluatableLink(std::move(oset), t)
 {
 	// Type must be as expected

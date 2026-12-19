@@ -126,7 +126,7 @@ void LGParseLink::init()
 	}
 }
 
-LGParseLink::LGParseLink(const HandleSeq&& oset, Type t)
+LGParseLink::LGParseLink(HandleSeq&& oset, Type t)
 	: FunctionLink(std::move(oset), t)
 {
 	// Type must be as expected
@@ -139,7 +139,7 @@ LGParseLink::LGParseLink(const HandleSeq&& oset, Type t)
 	init();
 }
 
-LGParseDisjuncts::LGParseDisjuncts(const HandleSeq&& oset, Type t)
+LGParseDisjuncts::LGParseDisjuncts(HandleSeq&& oset, Type t)
 	: LGParseLink(std::move(oset), t)
 {
 	// Type must be as expected
@@ -152,7 +152,7 @@ LGParseDisjuncts::LGParseDisjuncts(const HandleSeq&& oset, Type t)
 	init();
 }
 
-LGParseSections::LGParseSections(const HandleSeq&& oset, Type t)
+LGParseSections::LGParseSections(HandleSeq&& oset, Type t)
 	: LGParseLink(std::move(oset), t)
 {
 	// Type must be as expected
@@ -165,7 +165,7 @@ LGParseSections::LGParseSections(const HandleSeq&& oset, Type t)
 	init();
 }
 
-LGParseBonds::LGParseBonds(const HandleSeq&& oset, Type t)
+LGParseBonds::LGParseBonds(HandleSeq&& oset, Type t)
 	: LGParseLink(std::move(oset), t)
 {
 	// Type must be as expected
